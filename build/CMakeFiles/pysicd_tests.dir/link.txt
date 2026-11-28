@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\pysicd_tests.dir/objects.a
+C:\ProgramData\mingw64\mingw64\bin\ar.exe qc CMakeFiles\pysicd_tests.dir/objects.a @CMakeFiles\pysicd_tests.dir\objects1.rsp
+C:\ProgramData\mingw64\mingw64\bin\c++.exe -Wl,--whole-archive CMakeFiles\pysicd_tests.dir/objects.a -Wl,--no-whole-archive -o pysicd_tests.exe -Wl,--out-implib,libpysicd_tests.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\pysicd_tests.dir\linkLibs.rsp
