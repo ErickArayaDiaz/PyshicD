@@ -1,0 +1,2 @@
+C:\ProgramData\mingw64\mingw64\bin\ar.exe qc libpysicd_scenes.a CMakeFiles/pysicd_scenes.dir/src/scenes/Scenes.cpp.obj
+C:\ProgramData\mingw64\mingw64\bin\ranlib.exe libpysicd_scenes.a

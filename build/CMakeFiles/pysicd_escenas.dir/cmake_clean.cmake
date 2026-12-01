@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj"
-  "CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj.d"
+  "CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj"
+  "CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj.d"
   "libpysicd_escenas.dll.a"
   "pysicd_escenas.exe"
   "pysicd_escenas.exe.manifest"

@@ -74,32 +74,32 @@ include CMakeFiles/pysicd_escenas.dir/flags.make
 CMakeFiles/pysicd_escenas.dir/codegen:
 .PHONY : CMakeFiles/pysicd_escenas.dir/codegen
 
-CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj: CMakeFiles/pysicd_escenas.dir/flags.make
-CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj: CMakeFiles/pysicd_escenas.dir/includes_CXX.rsp
-CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/Main2.cpp
-CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj: CMakeFiles/pysicd_escenas.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj -MF CMakeFiles\pysicd_escenas.dir\Main2.cpp.obj.d -o CMakeFiles\pysicd_escenas.dir\Main2.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\Main2.cpp
+CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj: CMakeFiles/pysicd_escenas.dir/flags.make
+CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj: CMakeFiles/pysicd_escenas.dir/includes_CXX.rsp
+CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/demos/Main2.cpp
+CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj: CMakeFiles/pysicd_escenas.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj -MF CMakeFiles\pysicd_escenas.dir\demos\Main2.cpp.obj.d -o CMakeFiles\pysicd_escenas.dir\demos\Main2.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\demos\Main2.cpp
 
-CMakeFiles/pysicd_escenas.dir/Main2.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_escenas.dir/Main2.cpp.i"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\Main2.cpp > CMakeFiles\pysicd_escenas.dir\Main2.cpp.i
+CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.i"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\demos\Main2.cpp > CMakeFiles\pysicd_escenas.dir\demos\Main2.cpp.i
 
-CMakeFiles/pysicd_escenas.dir/Main2.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_escenas.dir/Main2.cpp.s"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\Main2.cpp -o CMakeFiles\pysicd_escenas.dir\Main2.cpp.s
+CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.s"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\demos\Main2.cpp -o CMakeFiles\pysicd_escenas.dir\demos\Main2.cpp.s
 
 # Object files for target pysicd_escenas
 pysicd_escenas_OBJECTS = \
-"CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj"
+"CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj"
 
 # External object files for target pysicd_escenas
 pysicd_escenas_EXTERNAL_OBJECTS =
 
-pysicd_escenas.exe: CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj
+pysicd_escenas.exe: CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj
 pysicd_escenas.exe: CMakeFiles/pysicd_escenas.dir/build.make
 pysicd_escenas.exe: libpysicd_render.a
-pysicd_escenas.exe: libpysicd_core.a
+pysicd_escenas.exe: libpysicd_physics.a
 pysicd_escenas.exe: C:/libs/SFML-install/lib/libsfml-graphics-s.a
 pysicd_escenas.exe: C:/libs/SFML-install/lib/libsfml-window-s.a
 pysicd_escenas.exe: C:/libs/SFML-install/lib/libsfml-system-s.a

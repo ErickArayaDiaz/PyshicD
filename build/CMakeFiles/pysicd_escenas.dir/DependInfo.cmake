@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/Users/erick/Documents/hola/PyshicD/Main2.cpp" "CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj" "gcc" "CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj.d"
+  "C:/Users/erick/Documents/hola/PyshicD/demos/Main2.cpp" "CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj" "gcc" "CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

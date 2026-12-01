@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/pysicd_caida.dir/Main.cpp.obj"
-  "CMakeFiles/pysicd_caida.dir/Main.cpp.obj.d"
+  "CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj"
+  "CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj.d"
   "libpysicd_caida.dll.a"
   "pysicd_caida.exe"
   "pysicd_caida.exe.manifest"

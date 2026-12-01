@@ -1,4 +1,5 @@
-C:/Users/erick/Documents/hola/PyshicD/build/CMakeFiles/pysicd_core.dir
+C:/Users/erick/Documents/hola/PyshicD/build/CMakeFiles/pysicd_physics.dir
+C:/Users/erick/Documents/hola/PyshicD/build/CMakeFiles/pysicd_scenes.dir
 C:/Users/erick/Documents/hola/PyshicD/build/CMakeFiles/pysicd_render.dir
 C:/Users/erick/Documents/hola/PyshicD/build/CMakeFiles/pysicd.dir
 C:/Users/erick/Documents/hola/PyshicD/build/CMakeFiles/pysicd_caida.dir

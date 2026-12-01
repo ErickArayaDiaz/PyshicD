@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/pysicd_render.dir/Renderer.cpp.obj"
-  "CMakeFiles/pysicd_render.dir/Renderer.cpp.obj.d"
+  "CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj"
+  "CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj.d"
   "libpysicd_render.a"
   "libpysicd_render.pdb"
 )

@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/Users/erick/Documents/hola/PyshicD/Renderer.cpp" "CMakeFiles/pysicd_render.dir/Renderer.cpp.obj" "gcc" "CMakeFiles/pysicd_render.dir/Renderer.cpp.obj.d"
+  "C:/Users/erick/Documents/hola/PyshicD/src/render/Renderer.cpp" "CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj" "gcc" "CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

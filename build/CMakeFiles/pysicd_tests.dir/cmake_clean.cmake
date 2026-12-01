@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/pysicd_tests.dir/Test.cpp.obj"
-  "CMakeFiles/pysicd_tests.dir/Test.cpp.obj.d"
+  "CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj"
+  "CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj.d"
   "libpysicd_tests.dll.a"
   "pysicd_tests.exe"
   "pysicd_tests.exe.manifest"

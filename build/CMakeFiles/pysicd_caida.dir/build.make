@@ -74,32 +74,32 @@ include CMakeFiles/pysicd_caida.dir/flags.make
 CMakeFiles/pysicd_caida.dir/codegen:
 .PHONY : CMakeFiles/pysicd_caida.dir/codegen
 
-CMakeFiles/pysicd_caida.dir/Main.cpp.obj: CMakeFiles/pysicd_caida.dir/flags.make
-CMakeFiles/pysicd_caida.dir/Main.cpp.obj: CMakeFiles/pysicd_caida.dir/includes_CXX.rsp
-CMakeFiles/pysicd_caida.dir/Main.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/Main.cpp
-CMakeFiles/pysicd_caida.dir/Main.cpp.obj: CMakeFiles/pysicd_caida.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_caida.dir/Main.cpp.obj"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_caida.dir/Main.cpp.obj -MF CMakeFiles\pysicd_caida.dir\Main.cpp.obj.d -o CMakeFiles\pysicd_caida.dir\Main.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\Main.cpp
+CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj: CMakeFiles/pysicd_caida.dir/flags.make
+CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj: CMakeFiles/pysicd_caida.dir/includes_CXX.rsp
+CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/demos/Main.cpp
+CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj: CMakeFiles/pysicd_caida.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj -MF CMakeFiles\pysicd_caida.dir\demos\Main.cpp.obj.d -o CMakeFiles\pysicd_caida.dir\demos\Main.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\demos\Main.cpp
 
-CMakeFiles/pysicd_caida.dir/Main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_caida.dir/Main.cpp.i"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\Main.cpp > CMakeFiles\pysicd_caida.dir\Main.cpp.i
+CMakeFiles/pysicd_caida.dir/demos/Main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_caida.dir/demos/Main.cpp.i"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\demos\Main.cpp > CMakeFiles\pysicd_caida.dir\demos\Main.cpp.i
 
-CMakeFiles/pysicd_caida.dir/Main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_caida.dir/Main.cpp.s"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\Main.cpp -o CMakeFiles\pysicd_caida.dir\Main.cpp.s
+CMakeFiles/pysicd_caida.dir/demos/Main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_caida.dir/demos/Main.cpp.s"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\demos\Main.cpp -o CMakeFiles\pysicd_caida.dir\demos\Main.cpp.s
 
 # Object files for target pysicd_caida
 pysicd_caida_OBJECTS = \
-"CMakeFiles/pysicd_caida.dir/Main.cpp.obj"
+"CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj"
 
 # External object files for target pysicd_caida
 pysicd_caida_EXTERNAL_OBJECTS =
 
-pysicd_caida.exe: CMakeFiles/pysicd_caida.dir/Main.cpp.obj
+pysicd_caida.exe: CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj
 pysicd_caida.exe: CMakeFiles/pysicd_caida.dir/build.make
 pysicd_caida.exe: libpysicd_render.a
-pysicd_caida.exe: libpysicd_core.a
+pysicd_caida.exe: libpysicd_physics.a
 pysicd_caida.exe: C:/libs/SFML-install/lib/libsfml-graphics-s.a
 pysicd_caida.exe: C:/libs/SFML-install/lib/libsfml-window-s.a
 pysicd_caida.exe: C:/libs/SFML-install/lib/libsfml-system-s.a

@@ -74,29 +74,29 @@ include CMakeFiles/pysicd_render.dir/flags.make
 CMakeFiles/pysicd_render.dir/codegen:
 .PHONY : CMakeFiles/pysicd_render.dir/codegen
 
-CMakeFiles/pysicd_render.dir/Renderer.cpp.obj: CMakeFiles/pysicd_render.dir/flags.make
-CMakeFiles/pysicd_render.dir/Renderer.cpp.obj: CMakeFiles/pysicd_render.dir/includes_CXX.rsp
-CMakeFiles/pysicd_render.dir/Renderer.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/Renderer.cpp
-CMakeFiles/pysicd_render.dir/Renderer.cpp.obj: CMakeFiles/pysicd_render.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_render.dir/Renderer.cpp.obj"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_render.dir/Renderer.cpp.obj -MF CMakeFiles\pysicd_render.dir\Renderer.cpp.obj.d -o CMakeFiles\pysicd_render.dir\Renderer.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\Renderer.cpp
+CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj: CMakeFiles/pysicd_render.dir/flags.make
+CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj: CMakeFiles/pysicd_render.dir/includes_CXX.rsp
+CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/src/render/Renderer.cpp
+CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj: CMakeFiles/pysicd_render.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj -MF CMakeFiles\pysicd_render.dir\src\render\Renderer.cpp.obj.d -o CMakeFiles\pysicd_render.dir\src\render\Renderer.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\src\render\Renderer.cpp
 
-CMakeFiles/pysicd_render.dir/Renderer.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_render.dir/Renderer.cpp.i"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\Renderer.cpp > CMakeFiles\pysicd_render.dir\Renderer.cpp.i
+CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.i"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\src\render\Renderer.cpp > CMakeFiles\pysicd_render.dir\src\render\Renderer.cpp.i
 
-CMakeFiles/pysicd_render.dir/Renderer.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_render.dir/Renderer.cpp.s"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\Renderer.cpp -o CMakeFiles\pysicd_render.dir\Renderer.cpp.s
+CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.s"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\src\render\Renderer.cpp -o CMakeFiles\pysicd_render.dir\src\render\Renderer.cpp.s
 
 # Object files for target pysicd_render
 pysicd_render_OBJECTS = \
-"CMakeFiles/pysicd_render.dir/Renderer.cpp.obj"
+"CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj"
 
 # External object files for target pysicd_render
 pysicd_render_EXTERNAL_OBJECTS =
 
-libpysicd_render.a: CMakeFiles/pysicd_render.dir/Renderer.cpp.obj
+libpysicd_render.a: CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj
 libpysicd_render.a: CMakeFiles/pysicd_render.dir/build.make
 libpysicd_render.a: CMakeFiles/pysicd_render.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libpysicd_render.a"

@@ -129,17 +129,30 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named pysicd_core
+# Target rules for targets named pysicd_physics
 
 # Build rule for target.
-pysicd_core: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 pysicd_core
-.PHONY : pysicd_core
+pysicd_physics: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 pysicd_physics
+.PHONY : pysicd_physics
 
 # fast build rule for target.
-pysicd_core/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/build
-.PHONY : pysicd_core/fast
+pysicd_physics/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/build
+.PHONY : pysicd_physics/fast
+
+#=============================================================================
+# Target rules for targets named pysicd_scenes
+
+# Build rule for target.
+pysicd_scenes: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 pysicd_scenes
+.PHONY : pysicd_scenes
+
+# fast build rule for target.
+pysicd_scenes/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_scenes.dir\build.make CMakeFiles/pysicd_scenes.dir/build
+.PHONY : pysicd_scenes/fast
 
 #=============================================================================
 # Target rules for targets named pysicd_render
@@ -219,269 +232,269 @@ test_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_prep/all
 .PHONY : test_prep/all
 
-CollisionDetector.obj: CollisionDetector.cpp.obj
-.PHONY : CollisionDetector.obj
+app/Main3.obj: app/Main3.cpp.obj
+.PHONY : app/Main3.obj
 
 # target to build an object file
-CollisionDetector.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/CollisionDetector.cpp.obj
-.PHONY : CollisionDetector.cpp.obj
+app/Main3.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd.dir\build.make CMakeFiles/pysicd.dir/app/Main3.cpp.obj
+.PHONY : app/Main3.cpp.obj
 
-CollisionDetector.i: CollisionDetector.cpp.i
-.PHONY : CollisionDetector.i
+app/Main3.i: app/Main3.cpp.i
+.PHONY : app/Main3.i
 
 # target to preprocess a source file
-CollisionDetector.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/CollisionDetector.cpp.i
-.PHONY : CollisionDetector.cpp.i
+app/Main3.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd.dir\build.make CMakeFiles/pysicd.dir/app/Main3.cpp.i
+.PHONY : app/Main3.cpp.i
 
-CollisionDetector.s: CollisionDetector.cpp.s
-.PHONY : CollisionDetector.s
+app/Main3.s: app/Main3.cpp.s
+.PHONY : app/Main3.s
 
 # target to generate assembly for a file
-CollisionDetector.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/CollisionDetector.cpp.s
-.PHONY : CollisionDetector.cpp.s
+app/Main3.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd.dir\build.make CMakeFiles/pysicd.dir/app/Main3.cpp.s
+.PHONY : app/Main3.cpp.s
 
-CollisionResolver.obj: CollisionResolver.cpp.obj
-.PHONY : CollisionResolver.obj
+demos/Main.obj: demos/Main.cpp.obj
+.PHONY : demos/Main.obj
 
 # target to build an object file
-CollisionResolver.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/CollisionResolver.cpp.obj
-.PHONY : CollisionResolver.cpp.obj
+demos/Main.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_caida.dir\build.make CMakeFiles/pysicd_caida.dir/demos/Main.cpp.obj
+.PHONY : demos/Main.cpp.obj
 
-CollisionResolver.i: CollisionResolver.cpp.i
-.PHONY : CollisionResolver.i
+demos/Main.i: demos/Main.cpp.i
+.PHONY : demos/Main.i
 
 # target to preprocess a source file
-CollisionResolver.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/CollisionResolver.cpp.i
-.PHONY : CollisionResolver.cpp.i
+demos/Main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_caida.dir\build.make CMakeFiles/pysicd_caida.dir/demos/Main.cpp.i
+.PHONY : demos/Main.cpp.i
 
-CollisionResolver.s: CollisionResolver.cpp.s
-.PHONY : CollisionResolver.s
+demos/Main.s: demos/Main.cpp.s
+.PHONY : demos/Main.s
 
 # target to generate assembly for a file
-CollisionResolver.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/CollisionResolver.cpp.s
-.PHONY : CollisionResolver.cpp.s
+demos/Main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_caida.dir\build.make CMakeFiles/pysicd_caida.dir/demos/Main.cpp.s
+.PHONY : demos/Main.cpp.s
 
-Integrator.obj: Integrator.cpp.obj
-.PHONY : Integrator.obj
+demos/Main2.obj: demos/Main2.cpp.obj
+.PHONY : demos/Main2.obj
 
 # target to build an object file
-Integrator.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/Integrator.cpp.obj
-.PHONY : Integrator.cpp.obj
+demos/Main2.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_escenas.dir\build.make CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.obj
+.PHONY : demos/Main2.cpp.obj
 
-Integrator.i: Integrator.cpp.i
-.PHONY : Integrator.i
+demos/Main2.i: demos/Main2.cpp.i
+.PHONY : demos/Main2.i
 
 # target to preprocess a source file
-Integrator.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/Integrator.cpp.i
-.PHONY : Integrator.cpp.i
+demos/Main2.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_escenas.dir\build.make CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.i
+.PHONY : demos/Main2.cpp.i
 
-Integrator.s: Integrator.cpp.s
-.PHONY : Integrator.s
+demos/Main2.s: demos/Main2.cpp.s
+.PHONY : demos/Main2.s
 
 # target to generate assembly for a file
-Integrator.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/Integrator.cpp.s
-.PHONY : Integrator.cpp.s
+demos/Main2.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_escenas.dir\build.make CMakeFiles/pysicd_escenas.dir/demos/Main2.cpp.s
+.PHONY : demos/Main2.cpp.s
 
-Main.obj: Main.cpp.obj
-.PHONY : Main.obj
+src/physics/CollisionDetector.obj: src/physics/CollisionDetector.cpp.obj
+.PHONY : src/physics/CollisionDetector.obj
 
 # target to build an object file
-Main.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_caida.dir\build.make CMakeFiles/pysicd_caida.dir/Main.cpp.obj
-.PHONY : Main.cpp.obj
+src/physics/CollisionDetector.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/CollisionDetector.cpp.obj
+.PHONY : src/physics/CollisionDetector.cpp.obj
 
-Main.i: Main.cpp.i
-.PHONY : Main.i
+src/physics/CollisionDetector.i: src/physics/CollisionDetector.cpp.i
+.PHONY : src/physics/CollisionDetector.i
 
 # target to preprocess a source file
-Main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_caida.dir\build.make CMakeFiles/pysicd_caida.dir/Main.cpp.i
-.PHONY : Main.cpp.i
+src/physics/CollisionDetector.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/CollisionDetector.cpp.i
+.PHONY : src/physics/CollisionDetector.cpp.i
 
-Main.s: Main.cpp.s
-.PHONY : Main.s
+src/physics/CollisionDetector.s: src/physics/CollisionDetector.cpp.s
+.PHONY : src/physics/CollisionDetector.s
 
 # target to generate assembly for a file
-Main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_caida.dir\build.make CMakeFiles/pysicd_caida.dir/Main.cpp.s
-.PHONY : Main.cpp.s
+src/physics/CollisionDetector.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/CollisionDetector.cpp.s
+.PHONY : src/physics/CollisionDetector.cpp.s
 
-Main2.obj: Main2.cpp.obj
-.PHONY : Main2.obj
+src/physics/CollisionResolver.obj: src/physics/CollisionResolver.cpp.obj
+.PHONY : src/physics/CollisionResolver.obj
 
 # target to build an object file
-Main2.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_escenas.dir\build.make CMakeFiles/pysicd_escenas.dir/Main2.cpp.obj
-.PHONY : Main2.cpp.obj
+src/physics/CollisionResolver.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/CollisionResolver.cpp.obj
+.PHONY : src/physics/CollisionResolver.cpp.obj
 
-Main2.i: Main2.cpp.i
-.PHONY : Main2.i
+src/physics/CollisionResolver.i: src/physics/CollisionResolver.cpp.i
+.PHONY : src/physics/CollisionResolver.i
 
 # target to preprocess a source file
-Main2.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_escenas.dir\build.make CMakeFiles/pysicd_escenas.dir/Main2.cpp.i
-.PHONY : Main2.cpp.i
+src/physics/CollisionResolver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/CollisionResolver.cpp.i
+.PHONY : src/physics/CollisionResolver.cpp.i
 
-Main2.s: Main2.cpp.s
-.PHONY : Main2.s
+src/physics/CollisionResolver.s: src/physics/CollisionResolver.cpp.s
+.PHONY : src/physics/CollisionResolver.s
 
 # target to generate assembly for a file
-Main2.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_escenas.dir\build.make CMakeFiles/pysicd_escenas.dir/Main2.cpp.s
-.PHONY : Main2.cpp.s
+src/physics/CollisionResolver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/CollisionResolver.cpp.s
+.PHONY : src/physics/CollisionResolver.cpp.s
 
-Main3.obj: Main3.cpp.obj
-.PHONY : Main3.obj
+src/physics/Integrator.obj: src/physics/Integrator.cpp.obj
+.PHONY : src/physics/Integrator.obj
 
 # target to build an object file
-Main3.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd.dir\build.make CMakeFiles/pysicd.dir/Main3.cpp.obj
-.PHONY : Main3.cpp.obj
+src/physics/Integrator.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/Integrator.cpp.obj
+.PHONY : src/physics/Integrator.cpp.obj
 
-Main3.i: Main3.cpp.i
-.PHONY : Main3.i
+src/physics/Integrator.i: src/physics/Integrator.cpp.i
+.PHONY : src/physics/Integrator.i
 
 # target to preprocess a source file
-Main3.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd.dir\build.make CMakeFiles/pysicd.dir/Main3.cpp.i
-.PHONY : Main3.cpp.i
+src/physics/Integrator.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/Integrator.cpp.i
+.PHONY : src/physics/Integrator.cpp.i
 
-Main3.s: Main3.cpp.s
-.PHONY : Main3.s
+src/physics/Integrator.s: src/physics/Integrator.cpp.s
+.PHONY : src/physics/Integrator.s
 
 # target to generate assembly for a file
-Main3.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd.dir\build.make CMakeFiles/pysicd.dir/Main3.cpp.s
-.PHONY : Main3.cpp.s
+src/physics/Integrator.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/Integrator.cpp.s
+.PHONY : src/physics/Integrator.cpp.s
 
-Renderer.obj: Renderer.cpp.obj
-.PHONY : Renderer.obj
+src/physics/RigidBody.obj: src/physics/RigidBody.cpp.obj
+.PHONY : src/physics/RigidBody.obj
 
 # target to build an object file
-Renderer.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_render.dir\build.make CMakeFiles/pysicd_render.dir/Renderer.cpp.obj
-.PHONY : Renderer.cpp.obj
+src/physics/RigidBody.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/RigidBody.cpp.obj
+.PHONY : src/physics/RigidBody.cpp.obj
 
-Renderer.i: Renderer.cpp.i
-.PHONY : Renderer.i
+src/physics/RigidBody.i: src/physics/RigidBody.cpp.i
+.PHONY : src/physics/RigidBody.i
 
 # target to preprocess a source file
-Renderer.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_render.dir\build.make CMakeFiles/pysicd_render.dir/Renderer.cpp.i
-.PHONY : Renderer.cpp.i
+src/physics/RigidBody.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/RigidBody.cpp.i
+.PHONY : src/physics/RigidBody.cpp.i
 
-Renderer.s: Renderer.cpp.s
-.PHONY : Renderer.s
+src/physics/RigidBody.s: src/physics/RigidBody.cpp.s
+.PHONY : src/physics/RigidBody.s
 
 # target to generate assembly for a file
-Renderer.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_render.dir\build.make CMakeFiles/pysicd_render.dir/Renderer.cpp.s
-.PHONY : Renderer.cpp.s
+src/physics/RigidBody.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/RigidBody.cpp.s
+.PHONY : src/physics/RigidBody.cpp.s
 
-RigidBody.obj: RigidBody.cpp.obj
-.PHONY : RigidBody.obj
+src/physics/World.obj: src/physics/World.cpp.obj
+.PHONY : src/physics/World.obj
 
 # target to build an object file
-RigidBody.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/RigidBody.cpp.obj
-.PHONY : RigidBody.cpp.obj
+src/physics/World.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/World.cpp.obj
+.PHONY : src/physics/World.cpp.obj
 
-RigidBody.i: RigidBody.cpp.i
-.PHONY : RigidBody.i
+src/physics/World.i: src/physics/World.cpp.i
+.PHONY : src/physics/World.i
 
 # target to preprocess a source file
-RigidBody.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/RigidBody.cpp.i
-.PHONY : RigidBody.cpp.i
+src/physics/World.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/World.cpp.i
+.PHONY : src/physics/World.cpp.i
 
-RigidBody.s: RigidBody.cpp.s
-.PHONY : RigidBody.s
+src/physics/World.s: src/physics/World.cpp.s
+.PHONY : src/physics/World.s
 
 # target to generate assembly for a file
-RigidBody.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/RigidBody.cpp.s
-.PHONY : RigidBody.cpp.s
+src/physics/World.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_physics.dir\build.make CMakeFiles/pysicd_physics.dir/src/physics/World.cpp.s
+.PHONY : src/physics/World.cpp.s
 
-Scenes.obj: Scenes.cpp.obj
-.PHONY : Scenes.obj
+src/render/Renderer.obj: src/render/Renderer.cpp.obj
+.PHONY : src/render/Renderer.obj
 
 # target to build an object file
-Scenes.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/Scenes.cpp.obj
-.PHONY : Scenes.cpp.obj
+src/render/Renderer.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_render.dir\build.make CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.obj
+.PHONY : src/render/Renderer.cpp.obj
 
-Scenes.i: Scenes.cpp.i
-.PHONY : Scenes.i
+src/render/Renderer.i: src/render/Renderer.cpp.i
+.PHONY : src/render/Renderer.i
 
 # target to preprocess a source file
-Scenes.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/Scenes.cpp.i
-.PHONY : Scenes.cpp.i
+src/render/Renderer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_render.dir\build.make CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.i
+.PHONY : src/render/Renderer.cpp.i
 
-Scenes.s: Scenes.cpp.s
-.PHONY : Scenes.s
+src/render/Renderer.s: src/render/Renderer.cpp.s
+.PHONY : src/render/Renderer.s
 
 # target to generate assembly for a file
-Scenes.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/Scenes.cpp.s
-.PHONY : Scenes.cpp.s
+src/render/Renderer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_render.dir\build.make CMakeFiles/pysicd_render.dir/src/render/Renderer.cpp.s
+.PHONY : src/render/Renderer.cpp.s
 
-Test.obj: Test.cpp.obj
-.PHONY : Test.obj
+src/scenes/Scenes.obj: src/scenes/Scenes.cpp.obj
+.PHONY : src/scenes/Scenes.obj
 
 # target to build an object file
-Test.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_tests.dir\build.make CMakeFiles/pysicd_tests.dir/Test.cpp.obj
-.PHONY : Test.cpp.obj
+src/scenes/Scenes.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_scenes.dir\build.make CMakeFiles/pysicd_scenes.dir/src/scenes/Scenes.cpp.obj
+.PHONY : src/scenes/Scenes.cpp.obj
 
-Test.i: Test.cpp.i
-.PHONY : Test.i
+src/scenes/Scenes.i: src/scenes/Scenes.cpp.i
+.PHONY : src/scenes/Scenes.i
 
 # target to preprocess a source file
-Test.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_tests.dir\build.make CMakeFiles/pysicd_tests.dir/Test.cpp.i
-.PHONY : Test.cpp.i
+src/scenes/Scenes.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_scenes.dir\build.make CMakeFiles/pysicd_scenes.dir/src/scenes/Scenes.cpp.i
+.PHONY : src/scenes/Scenes.cpp.i
 
-Test.s: Test.cpp.s
-.PHONY : Test.s
+src/scenes/Scenes.s: src/scenes/Scenes.cpp.s
+.PHONY : src/scenes/Scenes.s
 
 # target to generate assembly for a file
-Test.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_tests.dir\build.make CMakeFiles/pysicd_tests.dir/Test.cpp.s
-.PHONY : Test.cpp.s
+src/scenes/Scenes.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_scenes.dir\build.make CMakeFiles/pysicd_scenes.dir/src/scenes/Scenes.cpp.s
+.PHONY : src/scenes/Scenes.cpp.s
 
-World.obj: World.cpp.obj
-.PHONY : World.obj
+tests/Test.obj: tests/Test.cpp.obj
+.PHONY : tests/Test.obj
 
 # target to build an object file
-World.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/World.cpp.obj
-.PHONY : World.cpp.obj
+tests/Test.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_tests.dir\build.make CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj
+.PHONY : tests/Test.cpp.obj
 
-World.i: World.cpp.i
-.PHONY : World.i
+tests/Test.i: tests/Test.cpp.i
+.PHONY : tests/Test.i
 
 # target to preprocess a source file
-World.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/World.cpp.i
-.PHONY : World.cpp.i
+tests/Test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_tests.dir\build.make CMakeFiles/pysicd_tests.dir/tests/Test.cpp.i
+.PHONY : tests/Test.cpp.i
 
-World.s: World.cpp.s
-.PHONY : World.s
+tests/Test.s: tests/Test.cpp.s
+.PHONY : tests/Test.s
 
 # target to generate assembly for a file
-World.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_core.dir\build.make CMakeFiles/pysicd_core.dir/World.cpp.s
-.PHONY : World.cpp.s
+tests/Test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\pysicd_tests.dir\build.make CMakeFiles/pysicd_tests.dir/tests/Test.cpp.s
+.PHONY : tests/Test.cpp.s
 
 # Help Target
 help:
@@ -494,43 +507,44 @@ help:
 	@echo ... test
 	@echo ... pysicd
 	@echo ... pysicd_caida
-	@echo ... pysicd_core
 	@echo ... pysicd_escenas
+	@echo ... pysicd_physics
 	@echo ... pysicd_render
+	@echo ... pysicd_scenes
 	@echo ... pysicd_tests
-	@echo ... CollisionDetector.obj
-	@echo ... CollisionDetector.i
-	@echo ... CollisionDetector.s
-	@echo ... CollisionResolver.obj
-	@echo ... CollisionResolver.i
-	@echo ... CollisionResolver.s
-	@echo ... Integrator.obj
-	@echo ... Integrator.i
-	@echo ... Integrator.s
-	@echo ... Main.obj
-	@echo ... Main.i
-	@echo ... Main.s
-	@echo ... Main2.obj
-	@echo ... Main2.i
-	@echo ... Main2.s
-	@echo ... Main3.obj
-	@echo ... Main3.i
-	@echo ... Main3.s
-	@echo ... Renderer.obj
-	@echo ... Renderer.i
-	@echo ... Renderer.s
-	@echo ... RigidBody.obj
-	@echo ... RigidBody.i
-	@echo ... RigidBody.s
-	@echo ... Scenes.obj
-	@echo ... Scenes.i
-	@echo ... Scenes.s
-	@echo ... Test.obj
-	@echo ... Test.i
-	@echo ... Test.s
-	@echo ... World.obj
-	@echo ... World.i
-	@echo ... World.s
+	@echo ... app/Main3.obj
+	@echo ... app/Main3.i
+	@echo ... app/Main3.s
+	@echo ... demos/Main.obj
+	@echo ... demos/Main.i
+	@echo ... demos/Main.s
+	@echo ... demos/Main2.obj
+	@echo ... demos/Main2.i
+	@echo ... demos/Main2.s
+	@echo ... src/physics/CollisionDetector.obj
+	@echo ... src/physics/CollisionDetector.i
+	@echo ... src/physics/CollisionDetector.s
+	@echo ... src/physics/CollisionResolver.obj
+	@echo ... src/physics/CollisionResolver.i
+	@echo ... src/physics/CollisionResolver.s
+	@echo ... src/physics/Integrator.obj
+	@echo ... src/physics/Integrator.i
+	@echo ... src/physics/Integrator.s
+	@echo ... src/physics/RigidBody.obj
+	@echo ... src/physics/RigidBody.i
+	@echo ... src/physics/RigidBody.s
+	@echo ... src/physics/World.obj
+	@echo ... src/physics/World.i
+	@echo ... src/physics/World.s
+	@echo ... src/render/Renderer.obj
+	@echo ... src/render/Renderer.i
+	@echo ... src/render/Renderer.s
+	@echo ... src/scenes/Scenes.obj
+	@echo ... src/scenes/Scenes.i
+	@echo ... src/scenes/Scenes.s
+	@echo ... tests/Test.obj
+	@echo ... tests/Test.i
+	@echo ... tests/Test.s
 .PHONY : help
 
 

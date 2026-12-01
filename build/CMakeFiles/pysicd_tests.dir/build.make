@@ -74,31 +74,31 @@ include CMakeFiles/pysicd_tests.dir/flags.make
 CMakeFiles/pysicd_tests.dir/codegen:
 .PHONY : CMakeFiles/pysicd_tests.dir/codegen
 
-CMakeFiles/pysicd_tests.dir/Test.cpp.obj: CMakeFiles/pysicd_tests.dir/flags.make
-CMakeFiles/pysicd_tests.dir/Test.cpp.obj: CMakeFiles/pysicd_tests.dir/includes_CXX.rsp
-CMakeFiles/pysicd_tests.dir/Test.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/Test.cpp
-CMakeFiles/pysicd_tests.dir/Test.cpp.obj: CMakeFiles/pysicd_tests.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_tests.dir/Test.cpp.obj"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_tests.dir/Test.cpp.obj -MF CMakeFiles\pysicd_tests.dir\Test.cpp.obj.d -o CMakeFiles\pysicd_tests.dir\Test.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\Test.cpp
+CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj: CMakeFiles/pysicd_tests.dir/flags.make
+CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj: CMakeFiles/pysicd_tests.dir/includes_CXX.rsp
+CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj: C:/Users/erick/Documents/hola/PyshicD/tests/Test.cpp
+CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj: CMakeFiles/pysicd_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\erick\Documents\hola\PyshicD\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj -MF CMakeFiles\pysicd_tests.dir\tests\Test.cpp.obj.d -o CMakeFiles\pysicd_tests.dir\tests\Test.cpp.obj -c C:\Users\erick\Documents\hola\PyshicD\tests\Test.cpp
 
-CMakeFiles/pysicd_tests.dir/Test.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_tests.dir/Test.cpp.i"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\Test.cpp > CMakeFiles\pysicd_tests.dir\Test.cpp.i
+CMakeFiles/pysicd_tests.dir/tests/Test.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/pysicd_tests.dir/tests/Test.cpp.i"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\erick\Documents\hola\PyshicD\tests\Test.cpp > CMakeFiles\pysicd_tests.dir\tests\Test.cpp.i
 
-CMakeFiles/pysicd_tests.dir/Test.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_tests.dir/Test.cpp.s"
-	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\Test.cpp -o CMakeFiles\pysicd_tests.dir\Test.cpp.s
+CMakeFiles/pysicd_tests.dir/tests/Test.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/pysicd_tests.dir/tests/Test.cpp.s"
+	C:\ProgramData\mingw64\mingw64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\erick\Documents\hola\PyshicD\tests\Test.cpp -o CMakeFiles\pysicd_tests.dir\tests\Test.cpp.s
 
 # Object files for target pysicd_tests
 pysicd_tests_OBJECTS = \
-"CMakeFiles/pysicd_tests.dir/Test.cpp.obj"
+"CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj"
 
 # External object files for target pysicd_tests
 pysicd_tests_EXTERNAL_OBJECTS =
 
-pysicd_tests.exe: CMakeFiles/pysicd_tests.dir/Test.cpp.obj
+pysicd_tests.exe: CMakeFiles/pysicd_tests.dir/tests/Test.cpp.obj
 pysicd_tests.exe: CMakeFiles/pysicd_tests.dir/build.make
-pysicd_tests.exe: libpysicd_core.a
+pysicd_tests.exe: libpysicd_physics.a
 pysicd_tests.exe: CMakeFiles/pysicd_tests.dir/linkLibs.rsp
 pysicd_tests.exe: CMakeFiles/pysicd_tests.dir/objects1.rsp
 pysicd_tests.exe: CMakeFiles/pysicd_tests.dir/link.txt
