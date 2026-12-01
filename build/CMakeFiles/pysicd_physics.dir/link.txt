@@ -1,2 +1,0 @@
-C:\ProgramData\mingw64\mingw64\bin\ar.exe qc libpysicd_physics.a CMakeFiles/pysicd_physics.dir/src/physics/RigidBody.cpp.obj CMakeFiles/pysicd_physics.dir/src/physics/World.cpp.obj CMakeFiles/pysicd_physics.dir/src/physics/Integrator.cpp.obj CMakeFiles/pysicd_physics.dir/src/physics/CollisionDetector.cpp.obj CMakeFiles/pysicd_physics.dir/src/physics/CollisionResolver.cpp.obj
-C:\ProgramData\mingw64\mingw64\bin\ranlib.exe libpysicd_physics.a
